@@ -30,7 +30,7 @@ single flow execution.  When a flow is deployed from editor,
 deployment handler modifies the flow and distribute it appropriately
 among runtimes.
 
-<img alt="case-multiruntime" src="images/case-multiruntime.png" width=500>
+![case-multiruntime](images/case-multiruntime.png)
 
 #### Requirements
 - In Runtime:
@@ -45,7 +45,7 @@ Node-RED's flow editing facility makes programming easier.
 If we can use Node-RED editor to write a program runs on another platform,
 we could increase productivity.
 
-<img alt="case-otherruntime" src="images/case-otherruntime.png" width=500>
+![case-otherruntime](images/case-otherruntime.png)
 
 #### Requirements
 - In Editor or runtime
@@ -60,7 +60,7 @@ automatically generate stub to interact things.
 For example, W3C Web of Things uses "Thing Description", and OCF uses "Swagger/OpenAPI"
 for describe interface of Things.
 
-<img alt="case-generation" src="images/case-generation.png" width=500>
+![case-generation](images/case-generation.png)
 
 #### Requirements
 - In external systems
@@ -71,7 +71,7 @@ for describe interface of Things.
 
 ### Type of APIs
 
-<img alt="flow-api" src="images/flow-api.png" width=500>
+![flow-api](images/flow-api.png)
 
 - JavaScript API on Node-RED Editor(JS API(Editor))
   - Create/Read/Update/Delete a flow in editor
